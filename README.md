@@ -77,6 +77,7 @@ Servers for managing infrastructure as code tools like Terraform, CloudFormation
 
 Servers for monitoring, logging, and observability tools and platforms.
 
+- [shibley/apistatuscheck-mcp-server](https://github.com/shibley/apistatuscheck-mcp-server) - Monitor real-time status of 190+ popular APIs (OpenAI, Stripe, AWS, GitHub, etc.) and get incident alerts through MCP
 - [Coment-ML/Opik-MCP](https://github.com/comet-ml/opik-mcp) - Access to LLM observability, traces and monitoring captured by Opik
 - [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - Search dashboards, investigate incidents and query datasources in Grafana
 - [hyperb1iss/lucidity-mcp](https://github.com/hyperb1iss/lucidity-mcp) - Analyze AI-generated code quality across 10 critical dimensions
